@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-14T07:47:38.775777+00:00",
+  "updated_at": "2026-12-20T11:26:55.037226+00:00",
   "center": {
     "latitude": 37.51273,
     "longitude": 126.9531
   },
   "radius_km": 3,
-  "scanned": 32633,
-  "missing_coordinates": 259,
-  "count": 4860,
+  "scanned": 32592,
+  "missing_coordinates": 255,
+  "count": 4859,
   "restaurants": [
     {
       "id": "동작구|3190000-101-2023-00301",
@@ -2012,19 +2012,6 @@
       "coupang_eats": null
     },
     {
-      "id": "동작구|3190000-101-2005-00330",
-      "name": "마장동 고기집 노량진역점",
-      "address": "서울특별시 동작구 만양로 106, 2층 (노량진동)",
-      "category": "한식",
-      "latitude": 37.512958,
-      "longitude": 126.944501,
-      "distance_km": 0.759,
-      "license_date": "2005-12-16",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
       "id": "동작구|3190000-101-2008-00222",
       "name": "봉구비어 노량진역점",
       "address": "서울특별시 동작구 만양로14길 4 (노량진동)",
@@ -2748,6 +2735,19 @@
       "longitude": 126.946199,
       "distance_km": 0.789,
       "license_date": "2001-04-27",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
+      "id": "동작구|3190000-101-2016-00265",
+      "name": "만양떡볶이",
+      "address": "서울특별시 동작구 만양로3길 20, 신동아리버파크빌 3동 2층 203호 (노량진동)",
+      "category": "분식",
+      "latitude": 37.508222,
+      "longitude": 126.946199,
+      "distance_km": 0.789,
+      "license_date": "2016-11-15",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
@@ -8356,19 +8356,6 @@
       "coupang_eats": null
     },
     {
-      "id": "동작구|3190000-101-2016-00265",
-      "name": "포카치아 디뽈로",
-      "address": "서울특별시 동작구 서달로14라길 8, 1층 (흑석동)",
-      "category": "외국음식전문점(인도,태국등)",
-      "latitude": 37.506976,
-      "longitude": 126.963699,
-      "distance_km": 1.133,
-      "license_date": "2016-11-15",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
       "id": "동작구|3190000-101-1992-04390",
       "name": "전망 좋은집",
       "address": "서울특별시 동작구 노들로2길 9-4 (노량진동)",
@@ -12425,6 +12412,19 @@
       "coupang_eats": null
     },
     {
+      "id": "영등포구|3180000-101-2026-00918",
+      "name": "세스톤",
+      "address": "서울특별시 영등포구 63로 50, 63한화생명빌딩 별관 3층 (여의도동)",
+      "category": "경양식",
+      "latitude": 37.519834,
+      "longitude": 126.940072,
+      "distance_km": 1.394,
+      "license_date": "2026-12-14",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
       "id": "영등포구|3180000-101-1985-06422",
       "name": "슈치쿠(SHUCHIKU)",
       "address": "서울특별시 영등포구 63로 50 (여의도동,63빌딩 지상58층)",
@@ -13200,19 +13200,6 @@
       "longitude": 126.939272,
       "distance_km": 1.433,
       "license_date": "2013-08-21",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
-      "id": "영등포구|3180000-101-2013-00272",
-      "name": "공간분식",
-      "address": "서울특별시 영등포구 63로 40 (여의도동, 라이프오피스텔 지하16호 절반)",
-      "category": "분식",
-      "latitude": 37.519494,
-      "longitude": 126.939272,
-      "distance_km": 1.433,
-      "license_date": "2013-07-11",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
@@ -14791,6 +14778,19 @@
       "coupang_eats": null
     },
     {
+      "id": "용산구|3020000-101-2025-00200",
+      "name": "마일드하이클럽 용산",
+      "address": "서울특별시 용산구 한강대로7길 22, 1층 (한강로3가)",
+      "category": "경양식",
+      "latitude": 37.524751,
+      "longitude": 126.961834,
+      "distance_km": 1.543,
+      "license_date": "2025-05-14",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
       "id": "용산구|3020000-101-2010-00142",
       "name": "삼가식당",
       "address": "서울특별시 용산구 한강대로 31 (한강로3가,(지하1층))",
@@ -14799,19 +14799,6 @@
       "longitude": 126.962817,
       "distance_km": 1.543,
       "license_date": "2010-07-05",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
-      "id": "용산구|3020000-101-2025-00200",
-      "name": "퍼멘츠(FERMENTS)",
-      "address": "서울특별시 용산구 한강대로7길 22, 1층 (한강로3가)",
-      "category": "경양식",
-      "latitude": 37.524751,
-      "longitude": 126.961834,
-      "distance_km": 1.543,
-      "license_date": "2025-05-14",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
@@ -15754,7 +15741,7 @@
     },
     {
       "id": "용산구|3020000-101-2022-00263",
-      "name": "꺼꾸잽이초장집 용산점",
+      "name": "오타쿠 용산점",
       "address": "서울특별시 용산구 한강대로7길 10-13, 1층 (한강로3가)",
       "category": "한식",
       "latitude": 37.524893,
@@ -17769,7 +17756,7 @@
     },
     {
       "id": "용산구|3020000-101-2022-00518",
-      "name": "페레힐(Perehil)",
+      "name": "페레힐 용산(perehil)",
       "address": "서울특별시 용산구 한강대로15길 23-12, 1층 (한강로3가)",
       "category": "기타",
       "latitude": 37.525949,
@@ -18575,7 +18562,7 @@
     },
     {
       "id": "용산구|3020000-101-2023-00291",
-      "name": "백온생순대 용산본점",
+      "name": "백온순대국 용산본점",
       "address": "서울특별시 용산구 한강대로14길 69, 갑선빌딩 1층 102호 (한강로3가)",
       "category": "중국식",
       "latitude": 37.523444,
@@ -26843,7 +26830,7 @@
     },
     {
       "id": "동작구|3190000-101-2018-00009",
-      "name": "고렝",
+      "name": "고랭, 곽두팔 진심 떡볶이",
       "address": "서울특별시 동작구 상도로61길 72, 지하1층 B103호 (상도동, 제이플러스)",
       "category": "외국음식전문점(인도,태국등)",
       "latitude": 37.494475,
@@ -27123,19 +27110,6 @@
       "longitude": 126.964157,
       "distance_km": 2.11,
       "license_date": "2020-01-16",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
-      "id": "용산구|3020000-101-2026-00501",
-      "name": "21시아이스 용산아이파크몰",
-      "address": "서울특별시 용산구 한강대로23길 55, 용산아이파크몰 (한강로3가)",
-      "category": "기타",
-      "latitude": 37.529557,
-      "longitude": 126.964157,
-      "distance_km": 2.11,
-      "license_date": "2026-11-12",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
@@ -27986,19 +27960,6 @@
       "coupang_eats": null
     },
     {
-      "id": "용산구|3020000-101-2026-00528",
-      "name": "유일닭강정",
-      "address": "서울특별시 용산구 한강대로23길 55, 용산아이파크몰 7층 (한강로3가)",
-      "category": "기타",
-      "latitude": 37.529557,
-      "longitude": 126.964157,
-      "distance_km": 2.11,
-      "license_date": "2026-12-02",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
       "id": "용산구|3020000-101-2016-00085",
       "name": "인생의하이라이트",
       "address": "서울특별시 용산구 이촌로77길 19, 1층 (이촌동)",
@@ -28137,6 +28098,19 @@
       "longitude": 126.964157,
       "distance_km": 2.11,
       "license_date": "2021-05-21",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
+      "id": "용산구|3020000-101-2026-00548",
+      "name": "카페 두 레브",
+      "address": "서울특별시 용산구 한강대로23길 55, 용산아이파크몰 6층 (한강로3가)",
+      "category": "기타",
+      "latitude": 37.529557,
+      "longitude": 126.964157,
+      "distance_km": 2.11,
+      "license_date": "2026-12-18",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
@@ -37229,19 +37203,6 @@
       "coupang_eats": null
     },
     {
-      "id": "영등포구|3180000-101-2026-00113",
-      "name": "에프엠 에프앤비(FM F&B)",
-      "address": "서울특별시 영등포구 여의도한강공원길 231, 108호 (여의도동)",
-      "category": "기타",
-      "latitude": 37.529085,
-      "longitude": 126.936238,
-      "distance_km": 2.349,
-      "license_date": "2026-03-06",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
       "id": "영등포구|3180000-101-2026-00605",
       "name": "자담치킨 앤 스테프핫도그 이크루즈 여의도점",
       "address": "서울특별시 영등포구 여의동로 290, 진성나루 선착장 1층 (여의도동)",
@@ -37276,6 +37237,19 @@
       "longitude": 126.928006,
       "distance_km": 2.349,
       "license_date": "2026-05-12",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
+      "id": "영등포구|3180000-101-2026-00113",
+      "name": "카페인중독 서울크루즈점",
+      "address": "서울특별시 영등포구 여의도한강공원길 231, 108호 (여의도동)",
+      "category": "기타",
+      "latitude": 37.529085,
+      "longitude": 126.936238,
+      "distance_km": 2.349,
+      "license_date": "2026-03-06",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
@@ -38784,19 +38758,6 @@
       "longitude": 126.970202,
       "distance_km": 2.434,
       "license_date": "2025-06-30",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
-      "id": "용산구|3020000-101-2016-00108",
-      "name": "뜨락",
-      "address": "서울특별시 용산구 한강대로40길 18-6, 1층 (한강로2가)",
-      "category": "식육(숯불구이)",
-      "latitude": 37.529967,
-      "longitude": 126.970109,
-      "distance_km": 2.434,
-      "license_date": "2016-03-28",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
@@ -46797,6 +46758,19 @@
       "coupang_eats": null
     },
     {
+      "id": "영등포구|3180000-101-2026-00925",
+      "name": "머스타드 한남",
+      "address": "서울특별시 영등포구 여의대로 108, 더현대서울 B1층 (여의도동)",
+      "category": "기타",
+      "latitude": 37.52605,
+      "longitude": 126.928296,
+      "distance_km": 2.642,
+      "license_date": "2026-12-16",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
       "id": "영등포구|3180000-101-2021-00138",
       "name": "메이루(MEIRU)",
       "address": "서울특별시 영등포구 여의대로 108, 더현대서울 지하1층 (여의도동)",
@@ -47000,19 +46974,6 @@
       "longitude": 126.928296,
       "distance_km": 2.642,
       "license_date": "2025-11-10",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
-      "id": "영등포구|3180000-101-2026-00905",
-      "name": "빠밀 famill",
-      "address": "서울특별시 영등포구 여의대로 108, 더현대서울 식품관 지하1층 (여의도동)",
-      "category": "기타",
-      "latitude": 37.52605,
-      "longitude": 126.928296,
-      "distance_km": 2.642,
-      "license_date": "2026-12-09",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
@@ -47304,6 +47265,19 @@
       "coupang_eats": null
     },
     {
+      "id": "영등포구|3180000-101-2026-00928",
+      "name": "유일닭강정",
+      "address": "서울특별시 영등포구 여의대로 108, 더현대서울 B1층 (여의도동)",
+      "category": "호프/통닭",
+      "latitude": 37.52605,
+      "longitude": 126.928296,
+      "distance_km": 2.642,
+      "license_date": "2026-12-16",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
       "id": "영등포구|3180000-101-2021-00159",
       "name": "이에스 채우다(ES 채우다)",
       "address": "서울특별시 영등포구 여의대로 108, 파크원 타워1동 지하1층 (여의도동)",
@@ -47499,6 +47473,19 @@
       "coupang_eats": null
     },
     {
+      "id": "영등포구|3180000-101-2026-00923",
+      "name": "통통오징어",
+      "address": "서울특별시 영등포구 여의대로 108, 더현대서울 지하1층 (여의도동)",
+      "category": "분식",
+      "latitude": 37.52605,
+      "longitude": 126.928296,
+      "distance_km": 2.642,
+      "license_date": "2026-12-15",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
       "id": "영등포구|3180000-101-2023-00755",
       "name": "파이브가이즈 여의도",
       "address": "서울특별시 영등포구 여의대로 108, 더현대서울 지하1층 (여의도동)",
@@ -47676,19 +47663,6 @@
       "longitude": 126.928296,
       "distance_km": 2.642,
       "license_date": "2021-02-19",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
-      "id": "영등포구|3180000-101-2026-00898",
-      "name": "후토시",
-      "address": "서울특별시 영등포구 여의대로 108, 더현대서울 지하1층 (여의도동)",
-      "category": "기타",
-      "latitude": 37.52605,
-      "longitude": 126.928296,
-      "distance_km": 2.642,
-      "license_date": "2026-12-08",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
@@ -50073,19 +50047,6 @@
       "coupang_eats": null
     },
     {
-      "id": "영등포구|3180000-101-1998-06443",
-      "name": "동해복국대구탕",
-      "address": "서울특별시 영등포구 여의나루로 57 (여의도동)",
-      "category": "일식",
-      "latitude": 37.523178,
-      "longitude": 126.92545,
-      "distance_km": 2.701,
-      "license_date": "1998-11-07",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
       "id": "동작구|3190000-101-1989-05419",
       "name": "동화장",
       "address": "서울특별시 동작구 여의대방로24길 137 (대방동)",
@@ -51472,6 +51433,19 @@
       "longitude": 126.925433,
       "distance_km": 2.72,
       "license_date": "2026-12-11",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
+      "id": "영등포구|3180000-101-2026-00893",
+      "name": "스시켄",
+      "address": "서울특별시 영등포구 국제금융로2길 25, 2층 211호 (여의도동)",
+      "category": "일식",
+      "latitude": 37.523528,
+      "longitude": 126.925433,
+      "distance_km": 2.72,
+      "license_date": "2026-12-04",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
@@ -53324,7 +53298,7 @@
     },
     {
       "id": "용산구|3020000-101-2023-00231",
-      "name": "돌판장 주식회사",
+      "name": "돌판장 용산본점",
       "address": "서울특별시 용산구 한강대로53길 24, 1-2층 (한강로2가)",
       "category": "한식",
       "latitude": 37.533613,
@@ -62241,6 +62215,19 @@
       "coupang_eats": null
     },
     {
+      "id": "마포구|3130000-101-2026-00837",
+      "name": "쌀밥에 김치",
+      "address": "서울특별시 마포구 새창로 52, 상가12동 153호 (도화동, 도화동현대아파트)",
+      "category": "한식",
+      "latitude": 37.539426,
+      "longitude": 126.95386,
+      "distance_km": 2.969,
+      "license_date": "2026-11-09",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
       "id": "마포구|3130000-101-2016-00072",
       "name": "오늘통닭",
       "address": "서울특별시 마포구 새창로 52, 13동 102,103호 (도화동, 현대아파트)",
@@ -62358,6 +62345,19 @@
       "coupang_eats": null
     },
     {
+      "id": "용산구|3020000-101-2026-00546",
+      "name": "리틀갱스터(Little Gangster)",
+      "address": "서울특별시 용산구 새창로12길 11-3, 성심모자원 1층 104호 (도원동)",
+      "category": "한식",
+      "latitude": 37.539186,
+      "longitude": 126.957905,
+      "distance_km": 2.972,
+      "license_date": "2026-12-16",
+      "source": "data.go.kr/15154916",
+      "delivery_status": "unknown",
+      "coupang_eats": null
+    },
+    {
       "id": "용산구|3020000-101-2025-00191",
       "name": "솔른(Solen)",
       "address": "서울특별시 용산구 새창로12길 11-3, 성심모자원 1층 (도원동)",
@@ -62470,19 +62470,6 @@
       "longitude": 126.921006,
       "distance_km": 2.975,
       "license_date": "2002-08-21",
-      "source": "data.go.kr/15154916",
-      "delivery_status": "unknown",
-      "coupang_eats": null
-    },
-    {
-      "id": "관악구|3200000-101-2026-00413",
-      "name": "안녕하세요",
-      "address": "서울특별시 관악구 중앙길 100, 1층 (봉천동)",
-      "category": "경양식",
-      "latitude": 37.486103,
-      "longitude": 126.949861,
-      "distance_km": 2.975,
-      "license_date": "2026-09-21",
       "source": "data.go.kr/15154916",
       "delivery_status": "unknown",
       "coupang_eats": null
